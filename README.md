@@ -2,7 +2,7 @@
   Maintainer notes:
   - Replace the Selected Work placeholder when a project is ready to feature.
   - Add real contact links when available. Avoid placeholder links.
-  - Banner: assets/banner.svg
+  - Banner: assets/banner.svg (logo embedded from assets/logo.png)
 -->
 
 <div align="center">
